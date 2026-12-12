@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.8",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.8/web-0.3.8.zip",
-    "checksum": "bd56d8c5a6e52f50ecfd9cf96f21ea19ef848d7917c4a9acaf7cea8c87b00a23",
+    "versao": "0.3.9",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.9/web-0.3.9.zip",
+    "checksum": "5af2dd012f2a2c9396220054b0f774feaa430ecbe955c0dade3f2521b15386d8",
     "minVersionCode": 300,
-    "notas": "Estufa logo abaixo do quadro de mudas no Painel"
+    "notas": "Painel com a estufa em quadradinhos por bancada e aba Estufa com a água"
   }
 }
