@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.0",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.0/web-0.3.0.zip",
-    "checksum": "e905353bcdec72c2e32a1c9a0d3dbf47d793b0f0b88d70d05a69527850333b73",
+    "versao": "0.3.1",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.1/web-0.3.1.zip",
+    "checksum": "74b7f77574306a9cbccb7a741f0a9410881f827696011a3d4cfd24d256d5d37b",
     "minVersionCode": 300,
-    "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
+    "notas": "Cadastro: caixas do mesmo tamanho, endereço automático pelo CEP, data de nascimento digitada; Meu perfil agora salva"
   }
 }
