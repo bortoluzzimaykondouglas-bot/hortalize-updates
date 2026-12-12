@@ -1,0 +1,15 @@
+{
+  "apk": {
+    "versao": "0.3.0",
+    "versionCode": 300,
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.0/hortalize-0.3.0.apk",
+    "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
+  },
+  "web": {
+    "versao": "0.3.0",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.0/web-0.3.0.zip",
+    "checksum": "e905353bcdec72c2e32a1c9a0d3dbf47d793b0f0b88d70d05a69527850333b73",
+    "minVersionCode": 300,
+    "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
+  }
+}
