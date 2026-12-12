@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.5",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.5/web-0.3.5.zip",
-    "checksum": "1cadd103396d05cb59e261b27cc612c88095e1700d86380fad8385856022cf86",
+    "versao": "0.3.6",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.6/web-0.3.6.zip",
+    "checksum": "a93a5d40a53ff8e00907c20e5e8a04d87d0401cca179518a38df973a640e0e6f",
     "minVersionCode": 300,
-    "notas": "Código de recuperação de senha e perfil incluído no backup"
+    "notas": "Nova tela Estufa e água: fluxo animado das caixas e bancadas por nível, com os lotes em cada bancada"
   }
 }
