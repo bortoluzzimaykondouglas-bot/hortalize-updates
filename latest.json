@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.2",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.2/web-0.3.2.zip",
-    "checksum": "e759d67b270ef5481820ac949fb9de502998e7b98e2f805e8bf26ae7aacbe76d",
+    "versao": "0.3.3",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.3/web-0.3.3.zip",
+    "checksum": "b2f802eb1a41e5ffff4f005046264b5d7b5874a129249256863087754be6ec7c",
     "minVersionCode": 300,
-    "notas": "Corrige a biometria que pedia a digital de novo sem entrar"
+    "notas": "Números das caixas do painel, caixa e indicadores sempre dentro da caixa"
   }
 }
