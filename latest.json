@@ -6,9 +6,9 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.4",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.4/web-0.3.4.zip",
-    "checksum": "cd18bd8735f143f92942acab3e5de7aa8fee1eb7e3ce6ef92b7235a8fc7b2f63",
+    "versao": "0.3.5",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.5/web-0.3.5.zip",
+    "checksum": "1cadd103396d05cb59e261b27cc612c88095e1700d86380fad8385856022cf86",
     "minVersionCode": 300,
     "notas": "Código de recuperação de senha e perfil incluído no backup"
   }
