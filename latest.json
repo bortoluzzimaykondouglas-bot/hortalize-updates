@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.6",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.6/web-0.3.6.zip",
-    "checksum": "a93a5d40a53ff8e00907c20e5e8a04d87d0401cca179518a38df973a640e0e6f",
+    "versao": "0.3.7",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.7/web-0.3.7.zip",
+    "checksum": "631b78b7b2e2b294aaa48e94dd4c333e2d3ec2a1b4dd20ef1e39715715cc0660",
     "minVersionCode": 300,
-    "notas": "Nova tela Estufa e água: fluxo animado das caixas e bancadas por nível, com os lotes em cada bancada"
+    "notas": "Estufa redesenhada: canos contínuos, bomba de volta para a Caixa 1, nomes e níveis das caixas, e a estufa no Painel"
   }
 }
