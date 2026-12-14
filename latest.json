@@ -6,10 +6,10 @@
     "notas": "Avisos no celular na véspera e no dia das entregas; abas de baixo sem aperto (Caixa foi para Mais); botão + Pedido no topo"
   },
   "web": {
-    "versao": "0.4.2",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.2/web-0.4.2.zip",
-    "checksum": "d797459d6132193a08768dcc53b28aba52fa0b810d2882a9a83d862b8f9ef26e",
+    "versao": "0.4.3",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.3/web-0.4.3.zip",
+    "checksum": "629cddc6aeae72d8f77e44adb133401b76c1eabcc067892bd6a92f240e6a4b0a",
     "minVersionCode": 400,
-    "notas": "Topo em duas linhas com botões grandes + Novo pedido e + Novo lote; abas de baixo em duas fileiras de três com nomes inteiros"
+    "notas": "O fundo não desliza mais ao arrastar o dedo nas abas nem com uma janela aberta"
   }
 }
