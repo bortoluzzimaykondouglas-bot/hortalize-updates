@@ -6,10 +6,10 @@
     "notas": "Avisos no celular na véspera e no dia das entregas; abas de baixo sem aperto (Caixa foi para Mais); botão + Pedido no topo"
   },
   "web": {
-    "versao": "0.4.0",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.0/web-0.4.0.zip",
-    "checksum": "5427321ff8e4ab83bc0844c09409a13171830c6fecd5bcdca81a8273ef5de4ee",
+    "versao": "0.4.1",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.1/web-0.4.1.zip",
+    "checksum": "5fa396e31c7d11f9b452be912ceff468aa0f4c809a7afd25a60f3f42a14bb9d7",
     "minVersionCode": 400,
-    "notas": "Avisos no celular na véspera e no dia das entregas; abas de baixo sem aperto (Caixa foi para Mais); botão + Pedido no topo"
+    "notas": "Topo: nome do app não invade mais os botões; abas de baixo com espaço entre elas"
   }
 }
