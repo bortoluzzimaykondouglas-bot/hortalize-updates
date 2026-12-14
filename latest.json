@@ -1,15 +1,15 @@
 {
   "apk": {
-    "versao": "0.3.0",
-    "versionCode": 300,
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.0/hortalize-0.3.0.apk",
-    "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
+    "versao": "0.4.0",
+    "versionCode": 400,
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.0/hortalize-0.4.0.apk",
+    "notas": "Avisos no celular na véspera e no dia das entregas; abas de baixo sem aperto (Caixa foi para Mais); botão + Pedido no topo"
   },
   "web": {
-    "versao": "0.3.12",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.12/web-0.3.12.zip",
-    "checksum": "f0c261da674870005efc0355bd9e5e6a497456d04efdce7bee5764488feb2471",
-    "minVersionCode": 300,
-    "notas": "Nova aba Pedidos: pedidos da feira e redes, disponibilidade pelos lotes, alertas de entrega, mensagens prontas para WhatsApp"
+    "versao": "0.4.0",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.4.0/web-0.4.0.zip",
+    "checksum": "5427321ff8e4ab83bc0844c09409a13171830c6fecd5bcdca81a8273ef5de4ee",
+    "minVersionCode": 400,
+    "notas": "Avisos no celular na véspera e no dia das entregas; abas de baixo sem aperto (Caixa foi para Mais); botão + Pedido no topo"
   }
 }
