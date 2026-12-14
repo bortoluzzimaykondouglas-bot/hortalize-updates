@@ -6,10 +6,10 @@
     "notas": "Cadastro com login e biometria; atualizações automáticas pelo próprio app"
   },
   "web": {
-    "versao": "0.3.11",
-    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.11/web-0.3.11.zip",
-    "checksum": "095e6fdfe955e4b66bcc2eefdac9c13ccb315fe8c993c92bfcda2203404e604e",
+    "versao": "0.3.12",
+    "url": "https://github.com/bortoluzzimaykondouglas-bot/hortalize-updates/releases/download/v0.3.12/web-0.3.12.zip",
+    "checksum": "f0c261da674870005efc0355bd9e5e6a497456d04efdce7bee5764488feb2471",
     "minVersionCode": 300,
-    "notas": "Monitoramento da estufa: caixas, bomba, timer ao vivo, consumo de água e energia; seleção some ao tocar fora; fundo parado com janela aberta"
+    "notas": "Nova aba Pedidos: pedidos da feira e redes, disponibilidade pelos lotes, alertas de entrega, mensagens prontas para WhatsApp"
   }
 }
